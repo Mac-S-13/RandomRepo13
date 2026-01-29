@@ -41,4 +41,6 @@ public static void main(String args[]){
 
 	double LaptopDiscount = Laptop.calculateDiscount();
 	System.out.println("Discounted Price:" + LaptopDiscount);
+
+	LaptopDiscount -= Laptop.calculateDiscount();
 }
